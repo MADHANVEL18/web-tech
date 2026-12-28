@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <title>Student Registration Form</title>
+    <script src="stuscript.js" defer></script>
+</head>
+
+<body>
+    <h1>Student Registration Form</h1>
+    <form id="regform" method="POST" action="/register">
+        <div>
+            <label for="stuname">Name : </label>
+            <input type="text" id="stuname" name="stuname" required>
+        </div>
+        <div>
+            <label for="age">Age : </label>
+            <input type="number" name="age" min="18" max="30" id="age" required>
+        </div>
+        <div>
+            <label for="stuemail">Email : </label>
+            <input type="email" name="stuemail" id="stuemail" required>
+        </div>
+        <div>
+            <label for="psswd">Password : </label>
+            <input type="password" name="psswd" id="psswd" required>
+        </div>
+        <div>
+            <label>Gender : </label>
+
+            <label for="male">Male</label>
+            <input type="radio" id="male" value="male" name="gender">
+            <label for="female">Female</label>
+            <input type="radio" id="female" value="female" name="gender">
+        </div>
+        <div>
+            <label for="dept">Department : </label>
+            <select id="dept" name="dept" required>
+                <option value="" selected disabled name="dept">choose department</option>
+                <option value="aids" name="dept">AI&DS</option>
+                <option value="cse" name="dept">CSE</option>
+                <option value="it" name="dept">IT</option>
+                <option value="mech" name="dept">MECH</option>
+            </select>
+        </div>
+        <div>
+            <label>Skill</label>
+            <input type="checkbox" id="python" value="python" name="skill">
+            <label for="python" >Python</label>
+
+            <input type="checkbox" id="java" value="java" name="skill">
+            <label for="java">Java</label>
+
+            <input type="checkbox" id="html" value="html" name="skill">
+            <label for="html">HTML</label>
+        </div>
+        <div>
+            <label for="address">Address : </label>
+            <textarea rows="2" cols="25" id="address" name="address"></textarea>
+        </div>
+        <div>
+            <button type="submit">Submit Form</button>
+            <button type="reset">Reset Form</button>
+        </div>
+    </form>
+    <p id="message"></p>
+</body>
+
+</html>
