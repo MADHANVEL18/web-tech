@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home</title>
+    <script src="script.js" defer></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <img src="assets/image.png" alt="logo" width="200" height="70" style="display:inline;">
+    <h1 style="display:inline;">Details Collection Form</h1>
+    <h3>Please Provide correct details</h3>
+    <p>These details are intended to collected from the institution side so kindly give correct informations</p>
+    <h4 style="margin-bottom: 0;">Details Needed</h4>
+    <ol style="margin:0">
+        <li>Mandatory
+            <ol>
+                <li>Name</li>
+                <li>Department</li>
+                <li>Student ID</li>
+            </ol>
+        </li>
+        <li>Non Mandatory
+            <ul>
+                <li>Address</li>
+                <li>Phone No</li>
+                <li>Email ID</li>
+            </ul>
+        </li>
+    </ol>
+    <dl>
+        <dt>Topic 1</dt>
+        <dd>this was the description of topic 1 </dd>
+        <dt>Topic 2</dt>
+        <dd>this was the description of topic 2 </dd>
+    </dl>
+    <form id="form-inp">
+        <div>
+            <label for="username">Name</label>
+            <input type="text" placeholder="Your name" id="username" name="username" required>
+        </div>
+
+        <div>
+            <label for="dept">Department</label>
+            <input type="text" placeholder="AI&DS" id="dept" name="dept" required>
+        </div>
+        <div>
+            <label for="studentid">Student ID</label>
+            <input type="text" placeholder="SIT24AD000" id="studentid" name="studentid" required>
+        </div>
+        <button id="btn" type="submit" disabled>Submit</button>
+    </form>
+
+
+    <div>
+        <h3 id="dettitle" style="display:none;">Your Details</h3>
+        <span id="op1"></span>
+        <span id="op2"></span>
+        <span id="op3"></span>
+    </div>
+
+
+
+
+    <table border="1" style="border-collapse : collapse;">
+        <caption>Table Value</caption>
+        <tr>
+            <th>Title</th>
+            <th>Value</th>
+        </tr>
+        <tr>
+            <td>Name</td>
+            <td>Web Dev</td>
+        </tr>
+        <tr>
+            <td>Year</td>
+            <td>3rd Year</td>
+        </tr>
+        <tr>
+            <td>Dept</td>
+            <td>AI&DS</td>
+        </tr>
+    </table>
+
+    <a href="https://google.com" rel="noreferrer noopener" target="_blank">Terms and conditions</a>
+</body>
+
+</html>
