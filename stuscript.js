@@ -1,30 +1,35 @@
+let msg = document.getElementById("message");
+
 document.getElementById("regform").addEventListener("submit", async function (event) {
     event.preventDefault();
 
     let form = event.target;
-    let formdata = new FormData(form);
+    let data = new FormData(form);
 
-    let data = Object.fromEntries(formdata.entries());
-    data.skill = formdata.getAll("skill");
-
+    let jsondata = Object.fromEntries(data.entries());
     try {
-        let request = await fetch("https://webhook.site/652cdace-f219-4667-b095-c1df0746f015", {
-            method: "POST",
-            headers: {
-                "Content-Type": "application/json"
-            },
-            body: JSON.stringify(data)
-        })
 
-        let response = await request.text();
-        console.log(response);
-        document.getElementById("message").textContent = "Form Submitted Successfully";
-        let para = document.createElement("p");
-        para.textContent = response;
-        document.getElementById("message").appendChild(para);
+        let request = await fetch("https://webhook.site/a900d2db-72ee-45cf-a3df-54b97d9825a6",
+            {
+                method: "POST",
+                headers: {
+                    "Content-Type": "application/json"
+                },
+                body: JSON.stringify(jsondata)
+            }
+        )
+        let response = await request.json();
+        msg.innerHTML = "Form Submitted Successfully <br>" + response.ststatus + "<br>" + response.message;
+        msg.style.color = "green";
+        console.log(response.status);
+        console.log(response.ok);
+
+
     }
     catch (error) {
-        console.log(error)
-        document.getElementById("message").textContent = "Form Not submitted";
+        msg.textContent = "Form Not Submitted successfully" + error;
+        console.log(error);
+        msg.style.color = "red";
+
     }
 })

@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Event Listerner</title>
+</head>
+
+<body>
+    <label for="user">Enter Your Name</label>
+    <input id="user" type="text" name="user">
+    <script>
+        document.getElementById("user").addEventListener("input", function (event) {
+            event.preventDefault;
+            console.log(document.getElementById("user").value);
+            let t = document.createElement("p");
+            t.textContent = "Your Entered : " + document.getElementById("user").value;
+            t.style.color = "green";
+            t.id = "out";
+            if (document.body.lastChild.id === "out") {
+                document.body.removeChild(document.body.lastChild);
+            }
+            document.body.appendChild(t);
+        });
+
+        document.addEventListener("copy", function (event) {
+            event.preventDefault();
+        });
+        document.addEventListener("paste", function (event) {
+            event.preventDefault();
+        });
+        document.addEventListener("selectstart", function (event) {
+            event.preventDefault();
+        });
+
+    </script>
+</body>
+
+</html>

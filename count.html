@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <title>Counter</title>
+</head>
+
+<body>
+    <h1>Counter</h1>
+    <h3>Count : <span id="op"></span></h3>
+    <button id="inc">Add</button>
+    <button id="dec">Sub</button>
+    <button id="res">Reset</button>
+    <script>
+        let a = 0;
+        let out = document.getElementById("op");
+        out.textContent = a;
+        document.getElementById("inc").addEventListener("click", function () {
+            a += 1;
+            out.textContent = a;
+            check();
+        });
+        document.getElementById("dec").addEventListener("click", function () {
+            a -= 1;
+            out.textContent = a;
+            check();
+        });
+        document.getElementById("res").addEventListener("click", function () {
+            a = 0;
+            out.textContent = a;
+            check();
+        });
+
+        function check(){
+            document.getElementById("res").disabled= a===0;
+        };
+        check();
+    </script>
+</body>
+
+</html>
