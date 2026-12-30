@@ -220,27 +220,29 @@
 
 
 
-function login(us,pw){
-    return new Promise((res,rej)=>{
-        setTimeout(()=>{
-            if (us=='venkie' && pw=='123'){
-                res("success");
-            }
-            else{
-                rej("busted");
-            }
-        },3000);
-    })
-}
+// function login(us,pw){
+//     return new Promise((res,rej)=>{
+//         setTimeout(()=>{
+//             if (us=='venkie' && pw=='123'){
+//                 res("success");
+//             }
+//             else{
+//                 rej("busted");
+//             }
+//         },3000);
+//     })
+// }
 
-async function execute(){
-    try{
-        let a = await login("venkie","1234");
-        console.log(a);
-    }
-    catch(err){
-        console.log(err);
-    }
-}
+// async function execute(){
+//     try{
+//         let a = await login("venkie","1234");
+//         console.log(a);
+//     }
+//     catch(err){
+//         console.log(err);
+//     }
+// }
 
-execute();
+// execute();
+
+
