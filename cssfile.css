@@ -1,0 +1,80 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;700&display=swap');
+html {
+    min-height:95%;
+    min-width: 95%;
+    margin:10px;
+    padding : 10px;
+    /* background-color: lightblue; */
+    background-repeat:no-repeat;
+    background-size:15vw auto,auto;
+    background-position:center;
+    background-attachment: scroll;
+    background-origin:margin-box;
+    background-image: url(assets/image.png),radial-gradient(circle at top center, lightgreen,lightblue);
+    box-shadow:10px 10px 40px red;
+    background-blend-mode:normal;
+}
+
+#box {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+}
+
+h1 {
+    
+    font-family:"Poppins";
+     font-weight:bold;
+     font-style:normal;
+     text-align:right;
+    display:inline-block;
+    background: linear-gradient(to left, red , blue);
+    background-clip:text;
+    color:transparent;
+    text-transform: uppercase;
+    cursor:pointer;
+    letter-spacing: 5px;
+    text-shadow: 10px 3px 5px grey;
+}
+
+
+#inli1 {
+    display:inline-block;
+    background-color: red;
+    width:100px;
+    height: 100px;
+    
+}
+#inli2 {
+    display:inline-block;
+    background-color: rgba(255,0,0,1);
+    width:100px;
+    height: 100px;
+    position:relative;
+    top:200px;
+    left:200px;
+
+    
+}
+#inli3 {
+    display:inline-block;
+    
+    background-color: red;
+    width:100px;
+    height: 100px;
+
+    
+}
+
+#child {
+    display: inline-block;
+    position:absolute;
+    width:50px;
+    height: 50px;
+    background-color: blue;
+    top: 10px;
+    z-index: -1;
+    left: 20px;
+
+}
