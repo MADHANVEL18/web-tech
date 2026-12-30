@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <title>SVG & &copy; Canva </title>
+    </head>
+    <body>
+        <!-- <svg width="50vw" height="50vh" style="background:blue;">
+            <circle cx="50%" cy="50%" r="25" fill="red" />
+            <circle cx="49%" cy="49%" r="25" fill="yellow"/>
+        </svg> -->
+        <canvas id="box" width="200" height="200" ></canvas>
+        <script>
+            let a = document.getElementById("box");
+            let b = a.getContext("2d");
+            b.fillStyle="blue";
+            b.fillRect(20,20,100,100);
+        </script>
+    </body>
+</html>
